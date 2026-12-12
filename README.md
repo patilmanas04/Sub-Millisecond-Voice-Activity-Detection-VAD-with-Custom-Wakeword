@@ -76,3 +76,12 @@ pip install -r requirements.txt
 ```
 
 _(Note: If you are running this on an NVIDIA GPU, ensure you install the CUDA-compatible version of PyTorch first)._
+
+## Restore the Windows training environment
+
+This snapshot uses Python 3.12 and the PyTorch CUDA 12.1 wheels. Run these commands from the repository root in PowerShell:
+
+```powershell
+py -3.12 -m venv venv
+.\venv\Scripts\python.exe -m pip install -r requirements-windows.txt
+```
